@@ -1,6 +1,6 @@
 Project: Smart Home
 Temperature Limit: 28 C
-Light Mode: Manual Security
+Light Mode: Automatic Security
 Mode: Disabled
 Fan Speed: 2
 Door Lock: Manual
